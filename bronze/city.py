@@ -3,7 +3,7 @@ from pyspark.sql.functions import col, current_timestamp
 from pyspark.sql.functions import md5, concat_ws, sha2
 
 # Configuration
-SOURCE_PATH = "s3://goodcabs/data-store/city"
+SOURCE_PATH = "s3://goodcabs-bg/data-store/city"
 
 @dp.materialized_view(
     name="transportation.bronze.city",
