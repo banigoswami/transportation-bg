@@ -165,13 +165,9 @@ This project was completed as a hands-on learning implementation based on the Co
 
 **Tutorial:** [End-to-End Data Engineering Project using Databricks](https://youtu.be/bIIC44n2Dss)
 
-## Future Improvements
+##  Improvements
 
-- Extend the pipeline with additional datasets.
-- Implement more independent data quality checks.
-- Explore automated pipeline monitoring.
-- Add more business-focused analytical queries.
-- Improve pipeline documentation and testing.
+After completing the initial implementation, I independently worked on extending and improving the project to strengthen my understanding of data engineering concepts and gain additional hands-on experience with Databricks and data pipelines.
 
 ---
 
