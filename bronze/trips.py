@@ -1,10 +1,10 @@
 from pyspark import pipelines as dp
 import pyspark.sql.functions as F
 
-SOURCE_PATH = "s3://goodcabs/data-store/trips"
+SOURCE_PATH = "s3://goodcabs-bg/data-store/trips"
 
 
-# https://docs.databricks.com/aws/en/ingestion/cloud-object-storage/auto-loader/schema
+
 @dp.table(
     name="transportation.bronze.trips",
     comment="Streaming ingestion of raw orders data with Auto Loader",
@@ -27,7 +27,7 @@ def orders_bronze():
         .load(SOURCE_PATH)
     )
 
-     # Rename the problematic column
+     # Rename column
     df = df.withColumnRenamed(
         "distance_travelled(km)",
         "distance_travelled_km"
